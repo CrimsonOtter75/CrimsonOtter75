@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello there, I'm CrimsonOtter75 🐛
 
-<!--
-**CrimsonOtter75/CrimsonOtter75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Latvian native, German speaker
 
-Here are some ideas to get you started:
+I'm a computer engineering student. Curiosity-driven developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## On my radar
+
+- automation
+- databases
+- clean code
+
+## Spoken languages
+
+- Speaks Japanese, Dutch & a bit of Ukrainian
+
+## Beyond code
+
+- Into language learning
+- Will happily debate editor themes
+
+## Daily drivers
+
+- Python & Django, TypeScript & Node.js, Python & Flask, C#, OCaml, Swift
+
+## Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+## Quick intro
+
+- 💬 Ask me about self-hosting
+- 🔭 Currently building a small CLI tool
